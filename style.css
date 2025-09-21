@@ -1,0 +1,61 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header {
+    display: flex;
+    justify-content: center;
+    background-color: #111;
+    color: #ffffff;
+    padding-top: 20px;
+    width: 100%;
+}
+.area-card {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: #111;
+}
+.area-img {
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image, .bulma {
+    width: 200px;
+    transition: all ease-in-out 0.4s;
+}
+.bulma {
+    width: 150px;
+}
+.image:hover, .bulma:hover {
+    width: 250px;
+}
+.card {
+    border: 2px solid #111;
+    border-radius: 5px;
+    width: 300px;
+}
+.area-img {
+    background-color: azure;
+}
+
+.desc {
+    padding: 20px;
+    background-color: #666;
+}
+.name-person {
+    font-size: 30px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 4px;
+}
+.power {
+    color: #ffff00a7;
+    font-weight: bold;
+}
